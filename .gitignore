@@ -1,0 +1,36 @@
+# Environment
+.env
+*.env
+
+# Credentials
+config/*.json
+!config/config.json
+
+# Session files
+*.session
+*.session-journal
+
+# Downloads
+downloads/*
+!downloads/.gitkeep
+
+# Data
+data/*.json
+
+# Logs
+logs/*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo

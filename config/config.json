@@ -1,0 +1,32 @@
+{
+  "telegram": {
+    "api_id": "",
+    "api_hash": "",
+    "bot_token": "",
+    "channel_username": "@your_channel"
+  },
+  "youtube": {
+    "accounts": [
+      "config/credentials1.json",
+      "config/credentials2.json",
+      "config/credentials3.json"
+    ],
+    "daily_quota_limit": 6,
+    "privacy_status": "unlisted",
+    "category_id": "27"
+  },
+  "drive": {
+    "folder_id": null,
+    "share_publicly": true
+  },
+  "download": {
+    "path": "downloads",
+    "delete_after_upload": true,
+    "max_file_size_mb": 2000
+  },
+  "upload": {
+    "chunk_size_mb": 10,
+    "retry_attempts": 3,
+    "retry_delay_seconds": 60
+  }
+}
